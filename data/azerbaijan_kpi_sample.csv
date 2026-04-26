@@ -1,0 +1,37 @@
+month,region,city,channel,product_category,sales_team,active_outlets,sales_reps,sales_target_azn,net_sales_azn,gross_profit_azn,collections_azn,invoice_count,on_time_deliveries,total_deliveries,new_outlets
+2025-01,Absheron,Baku,Modern Trade,Beverages,Team East,148,8,245000,238600,54878,226120,612,575,604,6
+2025-01,West,Ganja,Traditional Trade,Snacks,Team West,102,5,156000,149800,33705,141900,391,357,383,4
+2025-01,Absheron,Sumqayit,Wholesale,Dairy,Team North,88,4,132000,127900,25836,120410,244,223,239,3
+2025-01,South,Lankaran,Traditional Trade,Beverages,Team South,76,4,98000,91350,19184,86470,218,194,209,5
+2025-01,Central,Mingachevir,Wholesale,Household,Team Central,63,3,84000,79120,16547,74210,176,156,170,2
+2025-01,Nakhchivan,Nakhchivan,Traditional Trade,Snacks,Team Nakhchivan,41,2,59000,55260,11718,51940,104,91,100,2
+2025-02,Absheron,Baku,Modern Trade,Beverages,Team East,151,8,248000,251900,58693,237850,625,589,614,5
+2025-02,West,Ganja,Traditional Trade,Snacks,Team West,105,5,158000,154700,34962,147320,399,365,389,3
+2025-02,Absheron,Sumqayit,Wholesale,Dairy,Team North,89,4,133000,131240,26642,124880,247,228,241,2
+2025-02,South,Lankaran,Traditional Trade,Beverages,Team South,78,4,99500,96210,20104,91350,224,201,213,4
+2025-02,Central,Mingachevir,Wholesale,Household,Team Central,64,3,84500,81380,17160,76140,181,161,173,1
+2025-02,Nakhchivan,Nakhchivan,Traditional Trade,Snacks,Team Nakhchivan,42,2,60000,58640,12432,55200,108,97,103,1
+2025-03,Absheron,Baku,Modern Trade,Beverages,Team East,153,8,252000,259400,61118,245720,638,603,620,7
+2025-03,West,Ganja,Traditional Trade,Snacks,Team West,107,5,160000,161350,36909,153880,406,376,395,4
+2025-03,Absheron,Sumqayit,Wholesale,Dairy,Team North,91,4,135500,136980,28081,129760,252,233,245,3
+2025-03,South,Lankaran,Traditional Trade,Beverages,Team South,79,4,100500,98810,20947,93760,228,206,216,4
+2025-03,Central,Mingachevir,Wholesale,Household,Team Central,65,3,85000,83940,17795,78630,183,167,177,2
+2025-03,Nakhchivan,Nakhchivan,Traditional Trade,Snacks,Team Nakhchivan,43,2,60500,59790,12855,56620,112,101,106,1
+2025-04,Absheron,Baku,Modern Trade,Beverages,Team East,155,8,255000,262300,61903,249410,641,610,623,6
+2025-04,West,Ganja,Traditional Trade,Snacks,Team West,109,5,161000,163820,37594,156010,412,382,398,4
+2025-04,Absheron,Sumqayit,Wholesale,Dairy,Team North,92,4,136000,138450,28382,131450,256,236,246,2
+2025-04,South,Lankaran,Traditional Trade,Beverages,Team South,81,4,101500,100920,21495,95580,231,210,218,3
+2025-04,Central,Mingachevir,Wholesale,Household,Team Central,66,3,86000,84710,18040,79410,186,169,178,2
+2025-04,Nakhchivan,Nakhchivan,Traditional Trade,Snacks,Team Nakhchivan,43,2,61000,60310,12967,57280,113,102,107,1
+2025-05,Absheron,Baku,Modern Trade,Beverages,Team East,158,8,258000,268100,63540,255900,652,621,632,8
+2025-05,West,Ganja,Traditional Trade,Snacks,Team West,111,5,163500,166240,38402,158460,418,388,402,5
+2025-05,Absheron,Sumqayit,Wholesale,Dairy,Team North,94,4,137000,140680,29021,133840,259,241,249,3
+2025-05,South,Lankaran,Traditional Trade,Beverages,Team South,82,4,102000,103450,22138,98060,235,214,221,4
+2025-05,Central,Mingachevir,Wholesale,Household,Team Central,67,3,86500,85890,18385,80710,188,171,180,1
+2025-05,Nakhchivan,Nakhchivan,Traditional Trade,Snacks,Team Nakhchivan,44,2,61500,61220,13224,58030,115,104,109,2
+2025-06,Absheron,Baku,Modern Trade,Beverages,Team East,160,8,262000,271400,64865,259730,661,632,640,7
+2025-06,West,Ganja,Traditional Trade,Snacks,Team West,112,5,165000,168490,39090,160940,421,393,406,4
+2025-06,Absheron,Sumqayit,Wholesale,Dairy,Team North,95,4,138000,142260,29448,135530,262,244,251,3
+2025-06,South,Lankaran,Traditional Trade,Beverages,Team South,83,4,103000,104760,22523,99220,238,218,224,4
+2025-06,Central,Mingachevir,Wholesale,Household,Team Central,68,3,87000,86980,18701,81980,191,174,182,2
+2025-06,Nakhchivan,Nakhchivan,Traditional Trade,Snacks,Team Nakhchivan,45,2,62000,61870,13493,58720,118,107,111,1
